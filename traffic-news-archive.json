@@ -2,10 +2,23 @@
   "source": "https://www.td.gov.hk/tc/special_news/trafficnews.xml",
   "sourceName": "特別交通消息（運輸署開放數據）",
   "note": "跨裝置共用的交通消息存檔，由 tools/build-traffic-news.js 產生；index.html 會下載並與即時資料及本機存檔合併。",
-  "generated": "2026-11-28T23:06:46.035Z",
+  "generated": "2026-11-29T03:51:42.255Z",
   "maxItems": 15,
   "count": 15,
   "messages": [
+    {
+      "id": "150716",
+      "heading": "道路事故",
+      "detail": "因火警，建發里(來回方向)的全線現已封閉。\r\n駕駛⼈⼠請考慮改⽤其他道路，並遵從在場警務⼈員指⽰。  現時上址交通繁忙。駕駛人士請盡量忍讓。  同時，以下因較早前發生的火警封閉的路段現已解封：\r\n(1)建隆街(來回⽅向)的全線；\r\n(2)建發街(來回⽅向)介乎河田街與建榮街之間的全線；及\r\n(3)建榮街(來回⽅向)介乎建發街與建安街之間的全線。  市民請留意電台/電視廣播的最新交通情況。",
+      "location": "建發里",
+      "direction": "",
+      "landmark": "",
+      "status": "更新情況",
+      "closed": false,
+      "whenText": "2026-11-29T10:12:00",
+      "whenMs": 1795918320000,
+      "storedAt": 1795924301180
+    },
     {
       "id": "150710",
       "heading": "道路事故",
@@ -187,19 +200,6 @@
       "whenText": "2026-11-24T09:03:00",
       "whenMs": 1795482180000,
       "storedAt": 1795483382187
-    },
-    {
-      "id": "150328",
-      "heading": "道路事故",
-      "detail": "較早前因交通意外而封閉的皇珠路(往屯門公路方向)近安定邨的部份行車線現已解封。",
-      "location": "皇珠路",
-      "direction": "屯門公路",
-      "landmark": "安定邨",
-      "status": "更新情況",
-      "closed": false,
-      "whenText": "2026-11-23T21:02:00",
-      "whenMs": 1795438920000,
-      "storedAt": 1795441887324
     }
   ]
 }
