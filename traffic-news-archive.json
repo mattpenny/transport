@@ -2,10 +2,23 @@
   "source": "https://www.td.gov.hk/tc/special_news/trafficnews.xml",
   "sourceName": "特別交通消息（運輸署開放數據）",
   "note": "跨裝置共用的交通消息存檔，由 tools/build-traffic-news.js 產生；index.html 會下載並與即時資料及本機存檔合併。",
-  "generated": "2026-11-29T21:02:05.122Z",
+  "generated": "2026-11-30T02:48:18.860Z",
   "maxItems": 15,
   "count": 15,
   "messages": [
+    {
+      "id": "150772",
+      "heading": "道路事故",
+      "detail": "較早前因交通意外而封閉的西貢公路(來回方向)近油麻莆街的部份行車線現已解封。",
+      "location": "西貢公路",
+      "direction": "",
+      "landmark": "油麻莆街",
+      "status": "更新情況",
+      "closed": false,
+      "whenText": "2026-11-30T10:35:00",
+      "whenMs": 1796006100000,
+      "storedAt": 1796006897957
+    },
     {
       "id": "150731",
       "heading": "渡輪事故",
@@ -187,19 +200,6 @@
       "whenText": "2026-11-25T11:36:00",
       "whenMs": 1795577760000,
       "storedAt": 1795580621743
-    },
-    {
-      "id": "150420",
-      "heading": "強風管理",
-      "detail": "因天氣情況改善，將軍澳跨灣大橋單車徑及行人路現已實施下列安排: 前往跨灣大橋人士請注意，跨灣大橋單車徑及行人路已經重開。",
-      "location": "將軍澳跨灣大橋",
-      "direction": "",
-      "landmark": "",
-      "status": "更新情況",
-      "closed": false,
-      "whenText": "2026-11-24T21:15:00",
-      "whenMs": 1795526100000,
-      "storedAt": 1795555497529
     }
   ]
 }
