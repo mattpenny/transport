@@ -2,10 +2,23 @@
   "source": "https://www.td.gov.hk/tc/special_news/trafficnews.xml",
   "sourceName": "特別交通消息（運輸署開放數據）",
   "note": "跨裝置共用的交通消息存檔，由 tools/build-traffic-news.js 產生；index.html 會下載並與即時資料及本機存檔合併。",
-  "generated": "2026-12-03T18:57:08.998Z",
+  "generated": "2026-12-04T09:51:17.608Z",
   "maxItems": 15,
   "count": 15,
   "messages": [
+    {
+      "id": "151083",
+      "heading": "道路事故",
+      "detail": "較早前因交通意外而封閉的觀塘繞道(往旺角方向)近觀塘碼頭的部份行車線現已解封。",
+      "location": "觀塘繞道",
+      "direction": "旺角",
+      "landmark": "觀塘碼頭",
+      "status": "更新情況",
+      "closed": false,
+      "whenText": "2026-12-04T17:28:00",
+      "whenMs": 1796376480000,
+      "storedAt": 1796377877117
+    },
     {
       "id": "151051",
       "heading": "道路事故",
@@ -187,19 +200,6 @@
       "whenText": "2026-11-27T16:42:00",
       "whenMs": 1795768920000,
       "storedAt": 1795769528846
-    },
-    {
-      "id": "150545",
-      "heading": "道路事故",
-      "detail": "較早前因交通意外而封閉的堅拿道東(往跑馬地方向)近體育道的部份行車線現已解封。",
-      "location": "堅拿道東",
-      "direction": "跑馬地",
-      "landmark": "體育道",
-      "status": "更新情況",
-      "closed": false,
-      "whenText": "2026-11-27T07:55:00",
-      "whenMs": 1795737300000,
-      "storedAt": 1795738230417
     }
   ]
 }
