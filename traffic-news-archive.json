@@ -2,10 +2,23 @@
   "source": "https://www.td.gov.hk/tc/special_news/trafficnews.xml",
   "sourceName": "特別交通消息（運輸署開放數據）",
   "note": "跨裝置共用的交通消息存檔，由 tools/build-traffic-news.js 產生；index.html 會下載並與即時資料及本機存檔合併。",
-  "generated": "2026-12-04T09:51:17.608Z",
+  "generated": "2026-12-04T18:33:20.707Z",
   "maxItems": 15,
   "count": 15,
   "messages": [
+    {
+      "id": "151106",
+      "heading": "道路事故",
+      "detail": "因水管緊急維修，佐敦道和上海街 交界的部份行車線現已封閉。",
+      "location": "佐敦道",
+      "direction": "",
+      "landmark": "",
+      "status": "最新情況",
+      "closed": false,
+      "whenText": "2026-12-04T22:17:00",
+      "whenMs": 1796393820000,
+      "storedAt": 1796409199408
+    },
     {
       "id": "151083",
       "heading": "道路事故",
@@ -187,19 +200,6 @@
       "whenText": "2026-11-28T00:30:00",
       "whenMs": 1795797000000,
       "storedAt": 1795804493805
-    },
-    {
-      "id": "150599",
-      "heading": "道路事故",
-      "detail": "因交通意外，屯門公路(往九龍方向)近新墟遊樂場的部份行車線現已封閉。 駕駛人士只可使用餘下行車線行車。 現時在屯門公路(往九龍方向)的車龍龍尾已到元朗公路近福亨村。 現時上址交通繁忙。",
-      "location": "屯門公路",
-      "direction": "九龍",
-      "landmark": "新墟遊樂場",
-      "status": "最新情況",
-      "closed": false,
-      "whenText": "2026-11-27T16:42:00",
-      "whenMs": 1795768920000,
-      "storedAt": 1795769528846
     }
   ]
 }
