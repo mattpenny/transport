@@ -2,10 +2,23 @@
   "source": "https://www.td.gov.hk/tc/special_news/trafficnews.xml",
   "sourceName": "特別交通消息（運輸署開放數據）",
   "note": "跨裝置共用的交通消息存檔，由 tools/build-traffic-news.js 產生；index.html 會下載並與即時資料及本機存檔合併。",
-  "generated": "2026-12-05T09:31:26.050Z",
+  "generated": "2026-12-05T18:31:09.191Z",
   "maxItems": 15,
   "count": 15,
   "messages": [
+    {
+      "id": "151151",
+      "heading": "道路事故",
+      "detail": "較早前因交通意外而封閉的清水灣道(往西貢方向)近牛池灣街市及熟食中心的部份行車線現已解封。",
+      "location": "清水灣道",
+      "direction": "西貢",
+      "landmark": "牛池灣街市及熟食中心",
+      "status": "完結",
+      "closed": true,
+      "whenText": "2026-12-05T19:59:00",
+      "whenMs": 1796471940000,
+      "storedAt": 1796495467505
+    },
     {
       "id": "151134",
       "heading": "道路事故",
@@ -187,19 +200,6 @@
       "whenText": "2026-11-28T21:12:00",
       "whenMs": 1795871520000,
       "storedAt": 1795907204644
-    },
-    {
-      "id": "150697",
-      "heading": "道路事故",
-      "detail": "屯門-赤鱲角隧道(往屯門方向)取消施間封(間歇性封閉)。",
-      "location": "龍富路迴旋處",
-      "direction": "",
-      "landmark": "",
-      "status": "更新情況",
-      "closed": false,
-      "whenText": "2026-11-28T17:20:00",
-      "whenMs": 1795857600000,
-      "storedAt": 1795858609454
     }
   ]
 }
