@@ -2,10 +2,23 @@
   "source": "https://www.td.gov.hk/tc/special_news/trafficnews.xml",
   "sourceName": "特別交通消息（運輸署開放數據）",
   "note": "跨裝置共用的交通消息存檔，由 tools/build-traffic-news.js 產生；index.html 會下載並與即時資料及本機存檔合併。",
-  "generated": "2026-12-06T00:40:31.641Z",
+  "generated": "2026-12-06T08:22:36.211Z",
   "maxItems": 15,
   "count": 15,
   "messages": [
+    {
+      "id": "151166",
+      "heading": "Car Park Publicity",
+      "detail": "西九文化區內所有停車場現已泊滿車輛，前往西九文化區一帶的市民請使用公共交通工具。",
+      "location": "",
+      "direction": "",
+      "landmark": "",
+      "status": "最新情況",
+      "closed": false,
+      "whenText": "2026-12-06T15:50:00",
+      "whenMs": 1796543400000,
+      "storedAt": 1796545355005
+    },
     {
       "id": "151161",
       "heading": "道路事故",
@@ -187,19 +200,6 @@
       "whenText": "2026-11-29T19:53:00",
       "whenMs": 1795953180000,
       "storedAt": 1795956409202
-    },
-    {
-      "id": "150716",
-      "heading": "道路事故",
-      "detail": "因火警，建發里(來回方向)的全線現已封閉。\r\n駕駛⼈⼠請考慮改⽤其他道路，並遵從在場警務⼈員指⽰。  現時上址交通繁忙。駕駛人士請盡量忍讓。  同時，以下因較早前發生的火警封閉的路段現已解封：\r\n(1)建隆街(來回⽅向)的全線；\r\n(2)建發街(來回⽅向)介乎河田街與建榮街之間的全線；及\r\n(3)建榮街(來回⽅向)介乎建發街與建安街之間的全線。  市民請留意電台/電視廣播的最新交通情況。",
-      "location": "建發里",
-      "direction": "",
-      "landmark": "",
-      "status": "更新情況",
-      "closed": false,
-      "whenText": "2026-11-29T10:12:00",
-      "whenMs": 1795918320000,
-      "storedAt": 1795924301180
     }
   ]
 }
