@@ -2,10 +2,23 @@
   "source": "https://www.td.gov.hk/tc/special_news/trafficnews.xml",
   "sourceName": "特別交通消息（運輸署開放數據）",
   "note": "跨裝置共用的交通消息存檔，由 tools/build-traffic-news.js 產生；index.html 會下載並與即時資料及本機存檔合併。",
-  "generated": "2026-12-06T23:29:15.249Z",
+  "generated": "2026-12-07T04:26:08.093Z",
   "maxItems": 15,
   "count": 15,
   "messages": [
+    {
+      "id": "151215",
+      "heading": "道路事故",
+      "detail": "較早前因交通意外而封閉的窩打老道(往旺角方向)和太子道西(往大角咀方向) 交界的部份行車線現已解封。",
+      "location": "窩打老道",
+      "direction": "旺角",
+      "landmark": "",
+      "status": "完結",
+      "closed": true,
+      "whenText": "2026-12-07T12:15:00",
+      "whenMs": 1796616900000,
+      "storedAt": 1796617567890
+    },
     {
       "id": "151180",
       "heading": "道路事故",
@@ -187,19 +200,6 @@
       "whenText": "2026-11-30T19:29:00",
       "whenMs": 1796038140000,
       "storedAt": 1796042311054
-    },
-    {
-      "id": "150772",
-      "heading": "道路事故",
-      "detail": "較早前因交通意外而封閉的西貢公路(來回方向)近油麻莆街的部份行車線現已解封。",
-      "location": "西貢公路",
-      "direction": "",
-      "landmark": "油麻莆街",
-      "status": "更新情況",
-      "closed": false,
-      "whenText": "2026-11-30T10:35:00",
-      "whenMs": 1796006100000,
-      "storedAt": 1796006897957
     }
   ]
 }
