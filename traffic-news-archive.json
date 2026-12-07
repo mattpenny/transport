@@ -2,10 +2,23 @@
   "source": "https://www.td.gov.hk/tc/special_news/trafficnews.xml",
   "sourceName": "特別交通消息（運輸署開放數據）",
   "note": "跨裝置共用的交通消息存檔，由 tools/build-traffic-news.js 產生；index.html 會下載並與即時資料及本機存檔合併。",
-  "generated": "2026-12-07T04:26:08.093Z",
+  "generated": "2026-12-07T15:54:58.467Z",
   "maxItems": 15,
   "count": 15,
   "messages": [
+    {
+      "id": "151268",
+      "heading": "道路事故",
+      "detail": "較早前因交通意外而封閉的吐露港公路(往大埔方向)近鹿茵山莊的快線現已解封。 車龍有待消散。",
+      "location": "吐露港公路",
+      "direction": "大埔",
+      "landmark": "鹿茵山莊",
+      "status": "完結",
+      "closed": true,
+      "whenText": "2026-12-07T20:26:00",
+      "whenMs": 1796646360000,
+      "storedAt": 1796658897206
+    },
     {
       "id": "151215",
       "heading": "道路事故",
@@ -187,19 +200,6 @@
       "whenText": "2026-12-01T11:08:00",
       "whenMs": 1796094480000,
       "storedAt": 1796095359203
-    },
-    {
-      "id": "150812",
-      "heading": "道路事故",
-      "detail": "較早前因交通意外而封閉的掃管埔路(往馬會道方向)近新運路的快線現已解封。",
-      "location": "掃管埔路",
-      "direction": "馬會道",
-      "landmark": "新運路",
-      "status": "完結",
-      "closed": true,
-      "whenText": "2026-11-30T19:29:00",
-      "whenMs": 1796038140000,
-      "storedAt": 1796042311054
     }
   ]
 }
