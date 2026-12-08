@@ -2,10 +2,23 @@
   "source": "https://www.td.gov.hk/tc/special_news/trafficnews.xml",
   "sourceName": "特別交通消息（運輸署開放數據）",
   "note": "跨裝置共用的交通消息存檔，由 tools/build-traffic-news.js 產生；index.html 會下載並與即時資料及本機存檔合併。",
-  "generated": "2026-12-07T15:54:58.467Z",
+  "generated": "2026-12-08T04:43:14.374Z",
   "maxItems": 15,
   "count": 15,
   "messages": [
+    {
+      "id": "151319",
+      "heading": "道路事故",
+      "detail": "因交通意外，龍翔道天橋(往荃灣方向)近彩虹邨的部份行車線仍然封閉。 駕駛人士只可使用餘下行車線行車。 現時在龍翔道天橋(往荃灣方向)的車龍龍尾已到觀塘道近啟業邨。 現時上址交通擠塞。",
+      "location": "龍翔道",
+      "direction": "荃灣",
+      "landmark": "彩虹邨",
+      "status": "更新情況",
+      "closed": false,
+      "whenText": "2026-12-08T12:22:00",
+      "whenMs": 1796703720000,
+      "storedAt": 1796704994200
+    },
     {
       "id": "151268",
       "heading": "道路事故",
@@ -187,19 +200,6 @@
       "whenText": "2026-12-01T21:59:00",
       "whenMs": 1796133540000,
       "storedAt": 1796161298269
-    },
-    {
-      "id": "150845",
-      "heading": "道路事故",
-      "detail": "因車輛故障，干諾道西天橋(往灣仔方向)近中區警署的慢線現已封閉。 駕駛人士只可使用餘下行車線行車。 現時上址交通繁忙。",
-      "location": "干諾道西",
-      "direction": "灣仔",
-      "landmark": "中區警署",
-      "status": "最新情況",
-      "closed": false,
-      "whenText": "2026-12-01T11:08:00",
-      "whenMs": 1796094480000,
-      "storedAt": 1796095359203
     }
   ]
 }
