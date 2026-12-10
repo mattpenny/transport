@@ -2,10 +2,23 @@
   "source": "https://www.td.gov.hk/tc/special_news/trafficnews.xml",
   "sourceName": "特別交通消息（運輸署開放數據）",
   "note": "跨裝置共用的交通消息存檔，由 tools/build-traffic-news.js 產生；index.html 會下載並與即時資料及本機存檔合併。",
-  "generated": "2026-12-10T05:08:41.911Z",
+  "generated": "2026-12-10T21:07:12.272Z",
   "maxItems": 15,
   "count": 15,
   "messages": [
+    {
+      "id": "151578",
+      "heading": "道路事故",
+      "detail": "較早前因火警而封閉的正街介乎干諾道西與德輔道西之間的全線現已解封。  同時，較早前因火警而封閉的干諾道西(往堅尼地城方向)近正街的部份行車線現已解封。",
+      "location": "正街",
+      "direction": "",
+      "landmark": "干諾道西",
+      "status": "完結",
+      "closed": true,
+      "whenText": "2026-12-11T00:56:00",
+      "whenMs": 1796921760000,
+      "storedAt": 1796936830553
+    },
     {
       "id": "151549",
       "heading": "道路事故",
@@ -187,19 +200,6 @@
       "whenText": "2026-12-05T09:10:00",
       "whenMs": 1796433000000,
       "storedAt": 1796434079638
-    },
-    {
-      "id": "151106",
-      "heading": "道路事故",
-      "detail": "因水管緊急維修，佐敦道和上海街 交界的部份行車線現已封閉。",
-      "location": "佐敦道",
-      "direction": "",
-      "landmark": "",
-      "status": "最新情況",
-      "closed": false,
-      "whenText": "2026-12-04T22:17:00",
-      "whenMs": 1796393820000,
-      "storedAt": 1796409199408
     }
   ]
 }
