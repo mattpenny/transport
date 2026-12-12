@@ -2,10 +2,23 @@
   "source": "https://www.td.gov.hk/tc/special_news/trafficnews.xml",
   "sourceName": "特別交通消息（運輸署開放數據）",
   "note": "跨裝置共用的交通消息存檔，由 tools/build-traffic-news.js 產生；index.html 會下載並與即時資料及本機存檔合併。",
-  "generated": "2026-12-12T03:58:39.909Z",
+  "generated": "2026-12-12T19:18:25.161Z",
   "maxItems": 15,
   "count": 15,
   "messages": [
+    {
+      "id": "151761",
+      "heading": "強風管理",
+      "detail": "由於強風，港珠澳大橋香港連接路已實施以下特別交通及運輸安排： 港珠澳大橋香港連接路的最高車速限制由每小時100 公里降低至每小時50 公里。",
+      "location": "港珠澳大橋香港連接路",
+      "direction": "",
+      "landmark": "",
+      "status": "最新情況",
+      "closed": false,
+      "whenText": "2026-12-12T23:15:00",
+      "whenMs": 1797088500000,
+      "storedAt": 1797103104020
+    },
     {
       "id": "151698",
       "heading": "道路事故",
@@ -187,19 +200,6 @@
       "whenText": "2026-12-06T08:18:00",
       "whenMs": 1796516280000,
       "storedAt": 1796517630432
-    },
-    {
-      "id": "151151",
-      "heading": "道路事故",
-      "detail": "較早前因交通意外而封閉的清水灣道(往西貢方向)近牛池灣街市及熟食中心的部份行車線現已解封。",
-      "location": "清水灣道",
-      "direction": "西貢",
-      "landmark": "牛池灣街市及熟食中心",
-      "status": "完結",
-      "closed": true,
-      "whenText": "2026-12-05T19:59:00",
-      "whenMs": 1796471940000,
-      "storedAt": 1796495467505
     }
   ]
 }
