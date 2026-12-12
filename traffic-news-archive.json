@@ -2,10 +2,23 @@
   "source": "https://www.td.gov.hk/tc/special_news/trafficnews.xml",
   "sourceName": "特別交通消息（運輸署開放數據）",
   "note": "跨裝置共用的交通消息存檔，由 tools/build-traffic-news.js 產生；index.html 會下載並與即時資料及本機存檔合併。",
-  "generated": "2026-12-11T10:59:08.560Z",
+  "generated": "2026-12-12T03:58:39.909Z",
   "maxItems": 15,
   "count": 15,
   "messages": [
+    {
+      "id": "151698",
+      "heading": "道路事故",
+      "detail": "因車輛故障，堅拿道天橋(往海底隧道方向)近軒尼詩道的部份行車線現已封閉。 駕駛人士只可使用餘下行車線行車。 現時上址交通繁忙。",
+      "location": "堅拿道天橋",
+      "direction": "海底隧道",
+      "landmark": "軒尼詩道",
+      "status": "最新情況",
+      "closed": false,
+      "whenText": "2026-12-12T11:50:00",
+      "whenMs": 1797047400000,
+      "storedAt": 1797047919034
+    },
     {
       "id": "151664",
       "heading": "道路事故",
@@ -187,19 +200,6 @@
       "whenText": "2026-12-05T19:59:00",
       "whenMs": 1796471940000,
       "storedAt": 1796495467505
-    },
-    {
-      "id": "151134",
-      "heading": "道路事故",
-      "detail": "因交通意外，將軍澳道(往觀塘方向)近翠屏南邨的部份行車線現已封閉。 駕駛人士只可使用餘下行車線行車。 現時上址交通繁忙。",
-      "location": "將軍澳道",
-      "direction": "觀塘",
-      "landmark": "翠屏南邨",
-      "status": "最新情況",
-      "closed": false,
-      "whenText": "2026-12-05T17:21:00",
-      "whenMs": 1796462460000,
-      "storedAt": 1796463084810
     }
   ]
 }
