@@ -2,10 +2,23 @@
   "source": "https://www.td.gov.hk/tc/special_news/trafficnews.xml",
   "sourceName": "特別交通消息（運輸署開放數據）",
   "note": "跨裝置共用的交通消息存檔，由 tools/build-traffic-news.js 產生；index.html 會下載並與即時資料及本機存檔合併。",
-  "generated": "2026-12-13T08:01:57.240Z",
+  "generated": "2026-12-13T23:56:59.553Z",
   "maxItems": 15,
   "count": 15,
   "messages": [
+    {
+      "id": "151803",
+      "heading": "道路事故",
+      "detail": "因水管爆裂，東京街(往李鄭屋邨方向)近保安道的部份行車線仍然封閉。\r\n駕駛人士只可使用餘下行車線行車。  受影響巴士路線陸續恢復原有路線行駛。  現時上址交通繁忙。",
+      "location": "東京街",
+      "direction": "李鄭屋邨",
+      "landmark": "保安道",
+      "status": "更新情況",
+      "closed": false,
+      "whenText": "2026-12-14T07:21:00",
+      "whenMs": 1797204060000,
+      "storedAt": 1797206218856
+    },
     {
       "id": "151796",
       "heading": "道路事故",
@@ -187,19 +200,6 @@
       "whenText": "2026-12-06T19:37:00",
       "whenMs": 1796557020000,
       "storedAt": 1796577551617
-    },
-    {
-      "id": "151166",
-      "heading": "Car Park Publicity",
-      "detail": "西九文化區內所有停車場現已泊滿車輛，前往西九文化區一帶的市民請使用公共交通工具。",
-      "location": "",
-      "direction": "",
-      "landmark": "",
-      "status": "最新情況",
-      "closed": false,
-      "whenText": "2026-12-06T15:50:00",
-      "whenMs": 1796543400000,
-      "storedAt": 1796545355005
     }
   ]
 }
