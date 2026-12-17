@@ -2,10 +2,23 @@
   "source": "https://www.td.gov.hk/tc/special_news/trafficnews.xml",
   "sourceName": "特別交通消息（運輸署開放數據）",
   "note": "跨裝置共用的交通消息存檔，由 tools/build-traffic-news.js 產生；index.html 會下載並與即時資料及本機存檔合併。",
-  "generated": "2026-12-17T09:04:03.178Z",
+  "generated": "2026-12-17T15:55:28.974Z",
   "maxItems": 15,
   "count": 15,
   "messages": [
+    {
+      "id": "152063",
+      "heading": "道路事故",
+      "detail": "較早前因交通意外而封閉的寶寧路(往將軍澳醫院方向)近影業路的快線現已解封。",
+      "location": "寶寧路",
+      "direction": "將軍澳醫院",
+      "landmark": "影業路",
+      "status": "完結",
+      "closed": true,
+      "whenText": "2026-12-17T20:45:00",
+      "whenMs": 1797511500000,
+      "storedAt": 1797522927213
+    },
     {
       "id": "152020",
       "heading": "其他事故",
@@ -187,19 +200,6 @@
       "whenText": "2026-12-09T22:02:00",
       "whenMs": 1796824920000,
       "storedAt": 1796825859986
-    },
-    {
-      "id": "151420",
-      "heading": "道路事故",
-      "detail": "因車輛故障，大埔公路　－　沙田段(往九龍方向)近沙田港鐵站的部份行車線現已封閉。 駕駛人士只可使用餘下行車線行車。 現時上址交通繁忙。",
-      "location": "大埔公路　－　沙田段",
-      "direction": "九龍",
-      "landmark": "沙田港鐵站",
-      "status": "最新情況",
-      "closed": false,
-      "whenText": "2026-12-09T09:45:00",
-      "whenMs": 1796780700000,
-      "storedAt": 1796781504011
     }
   ]
 }
