@@ -2,10 +2,23 @@
   "source": "https://www.td.gov.hk/tc/special_news/trafficnews.xml",
   "sourceName": "特別交通消息（運輸署開放數據）",
   "note": "跨裝置共用的交通消息存檔，由 tools/build-traffic-news.js 產生；index.html 會下載並與即時資料及本機存檔合併。",
-  "generated": "2026-12-17T20:10:25.115Z",
+  "generated": "2026-12-17T23:43:18.140Z",
   "maxItems": 15,
   "count": 15,
   "messages": [
+    {
+      "id": "152064",
+      "heading": "道路事故",
+      "detail": "較早前因水管緊急維修而封閉的蒲崗村道(往斧山道方向)近崇華街的慢線現已解封。",
+      "location": "蒲崗村道",
+      "direction": "斧山道",
+      "landmark": "崇華街",
+      "status": "更新情況",
+      "closed": false,
+      "whenText": "2026-12-18T07:07:00",
+      "whenMs": 1797548820000,
+      "storedAt": 1797550997203
+    },
     {
       "id": "152063",
       "heading": "道路事故",
@@ -187,19 +200,6 @@
       "whenText": "2026-12-10T12:53:00",
       "whenMs": 1796878380000,
       "storedAt": 1796879320833
-    },
-    {
-      "id": "151512",
-      "heading": "道路事故",
-      "detail": "因水管爆裂，漆咸道北(往九龍城⽅向)介乎新柳街與浙江街之間的全線仍然封閉。\r\n駕駛⼈⼠請考慮改⽤其他道路，並遵從在場警務⼈員指⽰。  受影響的巴士路線須改道行駛。\r\n有關個別巴士路線的最新服務情況，市民可參閱巴士公司的網頁或流動應用程式內的資訊。  現時上址交通繁忙。",
-      "location": "漆咸道北",
-      "direction": "九龍城",
-      "landmark": "山西街",
-      "status": "更新情況",
-      "closed": false,
-      "whenText": "2026-12-09T22:02:00",
-      "whenMs": 1796824920000,
-      "storedAt": 1796825859986
     }
   ]
 }
