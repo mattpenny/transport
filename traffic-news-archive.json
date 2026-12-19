@@ -2,10 +2,23 @@
   "source": "https://www.td.gov.hk/tc/special_news/trafficnews.xml",
   "sourceName": "特別交通消息（運輸署開放數據）",
   "note": "跨裝置共用的交通消息存檔，由 tools/build-traffic-news.js 產生；index.html 會下載並與即時資料及本機存檔合併。",
-  "generated": "2026-12-19T09:29:18.543Z",
+  "generated": "2026-12-19T15:06:30.406Z",
   "maxItems": 15,
   "count": 15,
   "messages": [
+    {
+      "id": "152183",
+      "heading": "道路事故",
+      "detail": "較早前因交通意外而封閉的吐露港公路(往上水方向)近大埔頭濾水廠的部份行車線現已解封。",
+      "location": "吐露港公路",
+      "direction": "上水",
+      "landmark": "大埔頭濾水廠",
+      "status": "完結",
+      "closed": true,
+      "whenText": "2026-12-19T19:47:00",
+      "whenMs": 1797680820000,
+      "storedAt": 1797692789431
+    },
     {
       "id": "152174",
       "heading": "強風管理",
@@ -187,19 +200,6 @@
       "whenText": "2026-12-14T07:21:00",
       "whenMs": 1797204060000,
       "storedAt": 1797206218856
-    },
-    {
-      "id": "151796",
-      "heading": "道路事故",
-      "detail": "較早前因有人在危險位置而封閉的長沙灣道(往旺角方向)近欽州街的部份行車線現已解封。",
-      "location": "長沙灣道",
-      "direction": "旺角",
-      "landmark": "欽州街",
-      "status": "完結",
-      "closed": true,
-      "whenText": "2026-12-13T15:18:00",
-      "whenMs": 1797146280000,
-      "storedAt": 1797148916885
     }
   ]
 }
