@@ -2,10 +2,23 @@
   "source": "https://www.td.gov.hk/tc/special_news/trafficnews.xml",
   "sourceName": "特別交通消息（運輸署開放數據）",
   "note": "跨裝置共用的交通消息存檔，由 tools/build-traffic-news.js 產生；index.html 會下載並與即時資料及本機存檔合併。",
-  "generated": "2026-12-20T06:44:50.265Z",
+  "generated": "2026-12-20T12:57:20.670Z",
   "maxItems": 15,
   "count": 15,
   "messages": [
+    {
+      "id": "152215",
+      "heading": "道路事故",
+      "detail": "以下路段的交通現已恢復正常:\r\n–廣東道(往梳士巴利道方向)\r\n–連翔道(往尖沙咀方向)近香港西九龍站\r\n–漆咸道南(往梳士巴利道方向)\r\n–梳士巴利道(往天星碼頭方向)\r\n–佐敦道(往西九龍公路方向)\r\n–彌敦道(往梳士巴利道方向)。",
+      "location": "",
+      "direction": "",
+      "landmark": "",
+      "status": "更新情況",
+      "closed": false,
+      "whenText": "2026-12-20T20:48:00",
+      "whenMs": 1797770880000,
+      "storedAt": 1797771439858
+    },
     {
       "id": "152204",
       "heading": "道路事故",
@@ -187,19 +200,6 @@
       "whenText": "2026-12-16T22:54:00",
       "whenMs": 1797432840000,
       "storedAt": 1797461379676
-    },
-    {
-      "id": "151941",
-      "heading": "道路事故",
-      "detail": "因車輛故障，彌敦道(往梳士巴利道方向)近中間道的部份行車線現已封閉。 駕駛人士只可使用餘下行車線行車。 現時上址交通繁忙。",
-      "location": "彌敦道",
-      "direction": "梳士巴利道",
-      "landmark": "中間道",
-      "status": "最新情況",
-      "closed": false,
-      "whenText": "2026-12-16T12:01:00",
-      "whenMs": 1797393660000,
-      "storedAt": 1797396487046
     }
   ]
 }
