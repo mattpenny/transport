@@ -2,10 +2,23 @@
   "source": "https://www.td.gov.hk/tc/special_news/trafficnews.xml",
   "sourceName": "特別交通消息（運輸署開放數據）",
   "note": "跨裝置共用的交通消息存檔，由 tools/build-traffic-news.js 產生；index.html 會下載並與即時資料及本機存檔合併。",
-  "generated": "2026-12-21T22:09:47.781Z",
+  "generated": "2026-12-22T03:24:18.014Z",
   "maxItems": 15,
   "count": 15,
   "messages": [
+    {
+      "id": "152327",
+      "heading": "道路事故",
+      "detail": "較早前因交通意外而封閉的荃灣路(往屯門公路方向)近荃灣公園的慢線現已解封。",
+      "location": "荃灣路",
+      "direction": "屯門公路",
+      "landmark": "荃灣公園",
+      "status": "更新情況",
+      "closed": false,
+      "whenText": "2026-12-22T11:21:00",
+      "whenMs": 1797909660000,
+      "storedAt": 1797909856751
+    },
     {
       "id": "152301",
       "heading": "道路事故",
@@ -187,19 +200,6 @@
       "whenText": "2026-12-18T15:10:00",
       "whenMs": 1797577800000,
       "storedAt": 1797587679550
-    },
-    {
-      "id": "152076",
-      "heading": "道路事故",
-      "detail": "較早前因交通意外而封閉的馬鞍山路(往沙田方向)近亞公角的部份行車線現已解封。",
-      "location": "馬鞍山路",
-      "direction": "沙田",
-      "landmark": "亞公角",
-      "status": "完結",
-      "closed": true,
-      "whenText": "2026-12-18T10:21:00",
-      "whenMs": 1797560460000,
-      "storedAt": 1797563539485
     }
   ]
 }
