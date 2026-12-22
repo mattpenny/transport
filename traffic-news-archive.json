@@ -2,10 +2,23 @@
   "source": "https://www.td.gov.hk/tc/special_news/trafficnews.xml",
   "sourceName": "特別交通消息（運輸署開放數據）",
   "note": "跨裝置共用的交通消息存檔，由 tools/build-traffic-news.js 產生；index.html 會下載並與即時資料及本機存檔合併。",
-  "generated": "2026-12-22T03:24:18.014Z",
+  "generated": "2026-12-22T10:34:31.915Z",
   "maxItems": 15,
   "count": 15,
   "messages": [
+    {
+      "id": "152362",
+      "heading": "道路事故",
+      "detail": "因交通意外，元朗公路(往上水方向)近大棠路的部份行車線現已封閉。 駕駛人士只可使用餘下行車線行車。 現時上址交通繁忙。",
+      "location": "元朗公路",
+      "direction": "上水",
+      "landmark": "大棠路",
+      "status": "最新情況",
+      "closed": false,
+      "whenText": "2026-12-22T18:26:00",
+      "whenMs": 1797935160000,
+      "storedAt": 1797935671024
+    },
     {
       "id": "152327",
       "heading": "道路事故",
@@ -187,19 +200,6 @@
       "whenText": "2026-12-18T21:25:00",
       "whenMs": 1797600300000,
       "storedAt": 1797637621095
-    },
-    {
-      "id": "152085",
-      "heading": "道路事故",
-      "detail": "較早前因交通意外而封閉的柯士甸道西(往紅磡方向)近廣東道的部份行車線現已解封。",
-      "location": "柯士甸道西",
-      "direction": "紅磡",
-      "landmark": "廣東道",
-      "status": "完結",
-      "closed": true,
-      "whenText": "2026-12-18T15:10:00",
-      "whenMs": 1797577800000,
-      "storedAt": 1797587679550
     }
   ]
 }
