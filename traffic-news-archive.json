@@ -2,10 +2,23 @@
   "source": "https://www.td.gov.hk/tc/special_news/trafficnews.xml",
   "sourceName": "特別交通消息（運輸署開放數據）",
   "note": "跨裝置共用的交通消息存檔，由 tools/build-traffic-news.js 產生；index.html 會下載並與即時資料及本機存檔合併。",
-  "generated": "2026-12-23T09:39:43.346Z",
+  "generated": "2026-12-23T16:56:34.317Z",
   "maxItems": 15,
   "count": 15,
   "messages": [
+    {
+      "id": "152454",
+      "heading": "道路事故",
+      "detail": "以下路段的交通現已恢復正常:\r\n–柯士甸道西(往紅磡方向)\r\n–連翔道(往尖沙咀方向)\r\n–廣東道(往梳士巴利道方向)\r\n–佐敦道(來回方向)\r\n。",
+      "location": "繁忙路段",
+      "direction": "",
+      "landmark": "",
+      "status": "完結",
+      "closed": true,
+      "whenText": "2026-12-23T20:30:00",
+      "whenMs": 1798029000000,
+      "storedAt": 1798044993282
+    },
     {
       "id": "152422",
       "heading": "道路事故",
@@ -187,19 +200,6 @@
       "whenText": "2026-12-20T02:05:00",
       "whenMs": 1797703500000,
       "storedAt": 1797719066448
-    },
-    {
-      "id": "152183",
-      "heading": "道路事故",
-      "detail": "較早前因交通意外而封閉的吐露港公路(往上水方向)近大埔頭濾水廠的部份行車線現已解封。",
-      "location": "吐露港公路",
-      "direction": "上水",
-      "landmark": "大埔頭濾水廠",
-      "status": "完結",
-      "closed": true,
-      "whenText": "2026-12-19T19:47:00",
-      "whenMs": 1797680820000,
-      "storedAt": 1797692789431
     }
   ]
 }
