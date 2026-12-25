@@ -2,10 +2,23 @@
   "source": "https://www.td.gov.hk/tc/special_news/trafficnews.xml",
   "sourceName": "特別交通消息（運輸署開放數據）",
   "note": "跨裝置共用的交通消息存檔，由 tools/build-traffic-news.js 產生；index.html 會下載並與即時資料及本機存檔合併。",
-  "generated": "2026-12-25T08:38:42.639Z",
+  "generated": "2026-12-25T16:05:54.255Z",
   "maxItems": 15,
   "count": 15,
   "messages": [
+    {
+      "id": "152539",
+      "heading": "道路事故",
+      "detail": "以下路段的交通現已恢復正常: –梳士巴利道(往天星碼頭方向) –彌敦道(往梳士巴利道方向)",
+      "location": "繁忙路段",
+      "direction": "",
+      "landmark": "",
+      "status": "更新情況",
+      "closed": false,
+      "whenText": "2026-12-25T23:59:00",
+      "whenMs": 1798214340000,
+      "storedAt": 1798214753354
+    },
     {
       "id": "152528",
       "heading": "道路事故",
@@ -187,19 +200,6 @@
       "whenText": "2026-12-21T13:50:00",
       "whenMs": 1797832200000,
       "storedAt": 1797832709587
-    },
-    {
-      "id": "152226",
-      "heading": "道路事故",
-      "detail": "較早前因車輛故障而封閉的新田公路(往元朗方向)近逢吉鄉的慢線現已解封。",
-      "location": "新田公路",
-      "direction": "元朗",
-      "landmark": "逢吉鄉",
-      "status": "更新情況",
-      "closed": false,
-      "whenText": "2026-12-21T07:54:00",
-      "whenMs": 1797810840000,
-      "storedAt": 1797811286262
     }
   ]
 }
