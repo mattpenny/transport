@@ -2,10 +2,23 @@
   "source": "https://www.td.gov.hk/tc/special_news/trafficnews.xml",
   "sourceName": "特別交通消息（運輸署開放數據）",
   "note": "跨裝置共用的交通消息存檔，由 tools/build-traffic-news.js 產生；index.html 會下載並與即時資料及本機存檔合併。",
-  "generated": "2026-12-24T21:44:08.050Z",
+  "generated": "2026-12-25T01:58:51.423Z",
   "maxItems": 15,
   "count": 15,
   "messages": [
+    {
+      "id": "152510",
+      "heading": "道路事故",
+      "detail": "因水管緊急維修，宏冠道(往臨興街方向)和臨樂街交界的部份行車線現已封閉。\r\n駕駛人士只可使用餘下行車線行車。  過海巴士第107線的九龍灣總站需暫時遷移至常悅道近企業廣場。\r\n有關個別巴士路線的最新服務情況，市民可參閱巴士公司的網頁或流動應用程式內的資訊。  現時上址交通繁忙。",
+      "location": "宏冠道",
+      "direction": "臨興街",
+      "landmark": "",
+      "status": "最新情況",
+      "closed": false,
+      "whenText": "2026-12-25T08:02:00",
+      "whenMs": 1798156920000,
+      "storedAt": 1798163931152
+    },
     {
       "id": "152506",
       "heading": "道路事故",
@@ -187,19 +200,6 @@
       "whenText": "2026-12-21T00:30:00",
       "whenMs": 1797784200000,
       "storedAt": 1797800093657
-    },
-    {
-      "id": "152215",
-      "heading": "道路事故",
-      "detail": "以下路段的交通現已恢復正常:\r\n–廣東道(往梳士巴利道方向)\r\n–連翔道(往尖沙咀方向)近香港西九龍站\r\n–漆咸道南(往梳士巴利道方向)\r\n–梳士巴利道(往天星碼頭方向)\r\n–佐敦道(往西九龍公路方向)\r\n–彌敦道(往梳士巴利道方向)。",
-      "location": "",
-      "direction": "",
-      "landmark": "",
-      "status": "更新情況",
-      "closed": false,
-      "whenText": "2026-12-20T20:48:00",
-      "whenMs": 1797770880000,
-      "storedAt": 1797771439858
     }
   ]
 }
