@@ -2,10 +2,23 @@
   "source": "https://www.td.gov.hk/tc/special_news/trafficnews.xml",
   "sourceName": "特別交通消息（運輸署開放數據）",
   "note": "跨裝置共用的交通消息存檔，由 tools/build-traffic-news.js 產生；index.html 會下載並與即時資料及本機存檔合併。",
-  "generated": "2026-12-26T01:26:35.417Z",
+  "generated": "2026-12-26T07:32:35.087Z",
   "maxItems": 15,
   "count": 15,
   "messages": [
+    {
+      "id": "152549",
+      "heading": "道路事故",
+      "detail": "赤柱一帶的道路現時非常擠塞，市民請盡量避免駕車前往赤柱。市民如需前往該區，應盡量使用公共運輸服務。",
+      "location": "赤柱一帶的道路現時非常擠塞",
+      "direction": "",
+      "landmark": "",
+      "status": "更新情況",
+      "closed": false,
+      "whenText": "2026-12-26T13:50:00",
+      "whenMs": 1798264200000,
+      "storedAt": 1798270354876
+    },
     {
       "id": "152544",
       "heading": "道路事故",
@@ -187,19 +200,6 @@
       "whenText": "2026-12-22T11:21:00",
       "whenMs": 1797909660000,
       "storedAt": 1797909856751
-    },
-    {
-      "id": "152301",
-      "heading": "道路事故",
-      "detail": "較早前因水管緊急維修而封閉的大埔公路　－　沙田段(往大埔方向)近火炭港鐵站的部份行車線現已解封。",
-      "location": "大埔公路　－　沙田段",
-      "direction": "大埔",
-      "landmark": "火炭港鐵站",
-      "status": "更新情況",
-      "closed": false,
-      "whenText": "2026-12-22T06:03:00",
-      "whenMs": 1797890580000,
-      "storedAt": 1797890987581
     }
   ]
 }
