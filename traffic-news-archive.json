@@ -2,10 +2,23 @@
   "source": "https://www.td.gov.hk/tc/special_news/trafficnews.xml",
   "sourceName": "特別交通消息（運輸署開放數據）",
   "note": "跨裝置共用的交通消息存檔，由 tools/build-traffic-news.js 產生；index.html 會下載並與即時資料及本機存檔合併。",
-  "generated": "2026-12-26T22:54:36.488Z",
+  "generated": "2026-12-27T02:06:58.681Z",
   "maxItems": 15,
   "count": 15,
   "messages": [
+    {
+      "id": "152567",
+      "heading": "道路事故",
+      "detail": "運輸署表⽰，通往萬宜⽔庫東壩的西貢萬宜路交通預計⼀般⽐較繁忙，專線⼩巴第9A號線的營辦商會按需要加強服務應付乘客需求。請遊⼈妥善規劃⾏程，預留充裕交通時間，同時在輪候時保持忍讓。",
+      "location": "西貢萬宜路",
+      "direction": "",
+      "landmark": "",
+      "status": "最新情況",
+      "closed": false,
+      "whenText": "2026-12-27T10:00:00",
+      "whenMs": 1798336800000,
+      "storedAt": 1798337217449
+    },
     {
       "id": "152561",
       "heading": "道路事故",
@@ -187,19 +200,6 @@
       "whenText": "2026-12-23T17:28:00",
       "whenMs": 1798018080000,
       "storedAt": 1798018782246
-    },
-    {
-      "id": "152398",
-      "heading": "道路事故",
-      "detail": "較早前因緊急維修而封閉的獅子山隧道(往沙田方向)的管道慢線現已解封。",
-      "location": "獅子山隧道",
-      "direction": "沙田",
-      "landmark": "",
-      "status": "完結",
-      "closed": true,
-      "whenText": "2026-12-23T10:26:00",
-      "whenMs": 1797992760000,
-      "storedAt": 1797994761729
     }
   ]
 }
