@@ -2,10 +2,23 @@
   "source": "https://www.td.gov.hk/tc/special_news/trafficnews.xml",
   "sourceName": "特別交通消息（運輸署開放數據）",
   "note": "跨裝置共用的交通消息存檔，由 tools/build-traffic-news.js 產生；index.html 會下載並與即時資料及本機存檔合併。",
-  "generated": "2026-12-28T07:07:04.214Z",
+  "generated": "2026-12-28T17:59:05.501Z",
   "maxItems": 15,
   "count": 15,
   "messages": [
+    {
+      "id": "152642",
+      "heading": "渡輪事故",
+      "detail": "以下渡輪服務於2026年12⽉29⽇作出臨時調整：\r\n\r\n珀麗灣客運有限公司\r\n\r\n「⾺灣-中環」航線：\r\n-⾺灣⾄中環：下午5時及下午7時30分開出的班次由巴⼠服務(路線NR338S)代替營運\r\n-中環⾄⾺灣：下午5時30分及下午8時開出的班次由巴⼠服務(路線NR338S)代替營運\r\n\r\n「⾺灣-荃灣」航線：\r\n-⾺灣⾄荃灣：取消上午8時10分開出的班次\r\n-荃灣⾄⾺灣：取消上午8時30分開出的班次。",
+      "location": "",
+      "direction": "",
+      "landmark": "",
+      "status": "更新情況",
+      "closed": false,
+      "whenText": "2026-12-28T21:35:00",
+      "whenMs": 1798464900000,
+      "storedAt": 1798480744720
+    },
     {
       "id": "152617",
       "heading": "道路事故",
@@ -187,19 +200,6 @@
       "whenText": "2026-12-25T08:02:00",
       "whenMs": 1798156920000,
       "storedAt": 1798163931152
-    },
-    {
-      "id": "152506",
-      "heading": "道路事故",
-      "detail": "以下路段的交通現已恢復正常: –廣東道(來回方向)近柯士甸道",
-      "location": "繁忙路段",
-      "direction": "",
-      "landmark": "",
-      "status": "完結",
-      "closed": true,
-      "whenText": "2026-12-25T00:01:00",
-      "whenMs": 1798128060000,
-      "storedAt": 1798148647101
     }
   ]
 }
