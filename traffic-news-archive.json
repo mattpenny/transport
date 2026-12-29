@@ -2,10 +2,23 @@
   "source": "https://www.td.gov.hk/tc/special_news/trafficnews.xml",
   "sourceName": "特別交通消息（運輸署開放數據）",
   "note": "跨裝置共用的交通消息存檔，由 tools/build-traffic-news.js 產生；index.html 會下載並與即時資料及本機存檔合併。",
-  "generated": "2026-12-29T01:32:13.573Z",
+  "generated": "2026-12-29T08:56:22.636Z",
   "maxItems": 15,
   "count": 15,
   "messages": [
+    {
+      "id": "152674",
+      "heading": "道路事故",
+      "detail": "較早前因交通意外而封閉的大欖隧道(往九龍方向)的部份行車線現已解封。",
+      "location": "大欖隧道",
+      "direction": "九龍",
+      "landmark": "",
+      "status": "完結",
+      "closed": true,
+      "whenText": "2026-12-29T16:05:00",
+      "whenMs": 1798531500000,
+      "storedAt": 1798534581747
+    },
     {
       "id": "152646",
       "heading": "道路事故",
@@ -187,19 +200,6 @@
       "whenText": "2026-12-25T23:59:00",
       "whenMs": 1798214340000,
       "storedAt": 1798214753354
-    },
-    {
-      "id": "152528",
-      "heading": "道路事故",
-      "detail": "較早前因車輛故障而封閉的太子道東(往觀塘方向)近四美街的快線現已解封。",
-      "location": "太子道東",
-      "direction": "觀塘",
-      "landmark": "四美街",
-      "status": "更新情況",
-      "closed": false,
-      "whenText": "2026-12-25T16:18:00",
-      "whenMs": 1798186680000,
-      "storedAt": 1798187921792
     }
   ]
 }
