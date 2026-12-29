@@ -2,10 +2,23 @@
   "source": "https://www.td.gov.hk/tc/special_news/trafficnews.xml",
   "sourceName": "特別交通消息（運輸署開放數據）",
   "note": "跨裝置共用的交通消息存檔，由 tools/build-traffic-news.js 產生；index.html 會下載並與即時資料及本機存檔合併。",
-  "generated": "2026-12-28T17:59:05.501Z",
+  "generated": "2026-12-29T01:32:13.573Z",
   "maxItems": 15,
   "count": 15,
   "messages": [
+    {
+      "id": "152646",
+      "heading": "道路事故",
+      "detail": "較早前因緊急路面維修而封閉的觀塘道(往油塘方向)近彩石里的部份行車線現已解封。",
+      "location": "觀塘道",
+      "direction": "油塘",
+      "landmark": "彩石里",
+      "status": "完結",
+      "closed": true,
+      "whenText": "2026-12-29T09:10:00",
+      "whenMs": 1798506600000,
+      "storedAt": 1798507932151
+    },
     {
       "id": "152642",
       "heading": "渡輪事故",
@@ -187,19 +200,6 @@
       "whenText": "2026-12-25T16:18:00",
       "whenMs": 1798186680000,
       "storedAt": 1798187921792
-    },
-    {
-      "id": "152510",
-      "heading": "道路事故",
-      "detail": "因水管緊急維修，宏冠道(往臨興街方向)和臨樂街交界的部份行車線現已封閉。\r\n駕駛人士只可使用餘下行車線行車。  過海巴士第107線的九龍灣總站需暫時遷移至常悅道近企業廣場。\r\n有關個別巴士路線的最新服務情況，市民可參閱巴士公司的網頁或流動應用程式內的資訊。  現時上址交通繁忙。",
-      "location": "宏冠道",
-      "direction": "臨興街",
-      "landmark": "",
-      "status": "最新情況",
-      "closed": false,
-      "whenText": "2026-12-25T08:02:00",
-      "whenMs": 1798156920000,
-      "storedAt": 1798163931152
     }
   ]
 }
