@@ -2,10 +2,23 @@
   "source": "https://www.td.gov.hk/tc/special_news/trafficnews.xml",
   "sourceName": "特別交通消息（運輸署開放數據）",
   "note": "跨裝置共用的交通消息存檔，由 tools/build-traffic-news.js 產生；index.html 會下載並與即時資料及本機存檔合併。",
-  "generated": "2026-12-29T22:31:03.345Z",
+  "generated": "2026-12-30T03:09:05.551Z",
   "maxItems": 15,
   "count": 15,
   "messages": [
+    {
+      "id": "152712",
+      "heading": "道路事故",
+      "detail": "因交通意外，寶石湖路(大頭嶺迴旋處) 的部份行車線仍然封閉。\r\n駕駛人士只可使用餘下行車線行車。  現時在粉嶺公路(往元朗方向)的車龍龍尾已到粉嶺公路近掃管埔路。\r\n現時在粉錦公路(往粉嶺方向)的車龍龍尾已到粉錦公路近北區醫院。\r\n現時在寶石湖路(往粉嶺方向)的車龍龍尾已到寶石湖路近馬會道。  駕駛人士請考慮改用其他道路。  現時上址交通擠塞。",
+      "location": "寶石湖路(大頭嶺迴旋處)",
+      "direction": "",
+      "landmark": "",
+      "status": "更新情況",
+      "closed": false,
+      "whenText": "2026-12-30T10:46:00",
+      "whenMs": 1798598760000,
+      "storedAt": 1798600144275
+    },
     {
       "id": "152697",
       "heading": "道路事故",
@@ -187,19 +200,6 @@
       "whenText": "2026-12-26T13:50:00",
       "whenMs": 1798264200000,
       "storedAt": 1798270354876
-    },
-    {
-      "id": "152544",
-      "heading": "道路事故",
-      "detail": "較早前因交通意外而封閉的秀茂坪道(往將軍澳道方向)近寶琳路的部份行車線現已解封。",
-      "location": "秀茂坪道",
-      "direction": "將軍澳道",
-      "landmark": "寶琳路",
-      "status": "更新情況",
-      "closed": false,
-      "whenText": "2026-12-26T08:56:00",
-      "whenMs": 1798246560000,
-      "storedAt": 1798248393527
     }
   ]
 }
