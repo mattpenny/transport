@@ -2,10 +2,23 @@
   "source": "https://www.td.gov.hk/tc/special_news/trafficnews.xml",
   "sourceName": "特別交通消息（運輸署開放數據）",
   "note": "跨裝置共用的交通消息存檔，由 tools/build-traffic-news.js 產生；index.html 會下載並與即時資料及本機存檔合併。",
-  "generated": "2027-01-01T01:29:11.642Z",
+  "generated": "2027-01-01T08:46:25.460Z",
   "maxItems": 15,
   "count": 15,
   "messages": [
+    {
+      "id": "152848",
+      "heading": "Car Park Publicity",
+      "detail": "西九文化區內所有停車場現已泊滿車輛，前往西九文化區一帶的市民請使用公共交通工具。駕駛人士請避免駕車前往西九文化區，如遇交通受阻，駕車人士請保持忍讓並遵從警方的指示。",
+      "location": "",
+      "direction": "",
+      "landmark": "",
+      "status": "最新情況",
+      "closed": false,
+      "whenText": "2027-01-01T16:32:00",
+      "whenMs": 1798792320000,
+      "storedAt": 1798793185212
+    },
     {
       "id": "152838",
       "heading": "道路事故",
@@ -187,19 +200,6 @@
       "whenText": "2026-12-28T06:20:00",
       "whenMs": 1798410000000,
       "storedAt": 1798583461884
-    },
-    {
-      "id": "152589",
-      "heading": "道路事故",
-      "detail": "較早前因車輛故障而封閉的東區走廊(往中環方向)近北角政府合署的慢線現已解封。",
-      "location": "東區走廊",
-      "direction": "中環",
-      "landmark": "北角政府合署",
-      "status": "完結",
-      "closed": true,
-      "whenText": "2026-12-27T22:52:00",
-      "whenMs": 1798383120000,
-      "storedAt": 1798404650106
     }
   ]
 }
